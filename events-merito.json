@@ -1,0 +1,30 @@
+[
+    {
+        "service": "email",
+        "alert_at": "2025-08-04T10:06:00Z"
+    },
+    {
+        "service": "email",
+        "alert_at": "2025-08-04T10:22:00Z"
+    },
+    {
+        "service": "push",
+        "alert_at": "2025-08-04T10:06:00Z"
+    },
+    {
+        "service": "push",
+        "alert_at": "2025-08-04T10:12:00Z"
+    },
+    {
+        "service": "push",
+        "alert_at": "2025-08-04T10:20:00Z"
+    },
+    {
+        "service": "sms",
+        "alert_at": "2025-08-04T10:12:00Z"
+    },
+    {
+        "service": "sms",
+        "alert_at": "2025-08-04T10:16:00Z"
+    }
+]
